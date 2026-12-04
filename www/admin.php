@@ -9,7 +9,7 @@ if (!isset($_SESSION["id_usuario"])) {
 
 if ($_SESSION["perfil_usuario"] != "admin") {
     echo "Acesso negado. Esta área é exclusiva para administradores.";
-    exit;
+    exit; 
 }
 
 include("conexao.php");
